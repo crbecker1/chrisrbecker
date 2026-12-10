@@ -15,6 +15,14 @@
 
 window.ARTICLES = [
   {
+    title: 'The people who hold design systems together',
+    url: 'https://medium.com/user-experience-design-1/the-people-who-hold-design-systems-together-5cca9f694111?sk=d0aa8a3cc855f22c94771d44d497a07f',
+    date: '2026-12-04',
+    tags: ['Design Systems', 'UX'],
+    excerpt: 'A discussion of the role of “glue people” in design systems.',
+    image: 'images/writing/GarbageUXkids.png'
+  },
+  {
     title: 'The next larger context',
     url: 'https://medium.com/user-experience-design-1/the-next-larger-context-4dd0c91a7c5b?sk=e54977f11de339abbe2b618e98ef4ce8',
     date: '2026-09-28',
