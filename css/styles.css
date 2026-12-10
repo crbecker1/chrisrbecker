@@ -396,7 +396,7 @@ dialog::backdrop { background: rgba(11, 42, 91, .55); backdrop-filter: blur(3px)
 /* Sub pages -------------------------------------------------------------- */
 .page-hero { padding-block: clamp(3rem, 7vw, 5.5rem); background: linear-gradient(160deg, var(--blue-100), var(--teal-100) 70%, #fff); }
 .page-hero h1 { margin-bottom: .3em; }
-.page-hero--bar { height: 200px; padding-block: 0; display: flex; align-items: center; background: none; border-bottom: 1px solid var(--blue-100); }
+.page-hero--bar { min-height: 200px; padding-block: 1rem; display: flex; align-items: center; background: none; border-bottom: 1px solid var(--blue-100); }
 .page-hero--bar h1 { font-size: clamp(1.75rem, 3vw + .5rem, 2.5rem); }
 .page-hero--bar .lede { font-size: 1rem; margin-bottom: 0; }
 .prose { max-width: 68ch; }
@@ -518,8 +518,8 @@ dialog::backdrop { background: rgba(11, 42, 91, .55); backdrop-filter: blur(3px)
   .placeholder-img { aspect-ratio: 16 / 10; }
 }
 
-/* Breakpoint 1 — MOBILE: phone-shaped portrait canvas */
-@media (max-width: 767px) {
+/* Menu button: phones and small tablets, where the full link row does not fit */
+@media (max-width: 899px) {
   :root { --nav-h: 62px; }
   .nav__toggle { display: inline-flex; }
   .nav { grid-template-rows: var(--nav-h); }
@@ -536,6 +536,10 @@ dialog::backdrop { background: rgba(11, 42, 91, .55); backdrop-filter: blur(3px)
   .subnav { top: var(--nav-h); }
   .nav__secondary { flex-direction: row; align-items: center; gap: 1.1rem; }
   .nav__secondary .nav__label { display: none; }
+}
+
+/* Breakpoint 1 — MOBILE: phone-shaped portrait canvas */
+@media (max-width: 767px) {
   /* Drawing area runs edge to edge on phones */
   .device { width: 100vw; max-width: none; margin-inline: calc(50% - 50vw); border: 0; border-radius: 0; border-block: 1px solid var(--line); box-shadow: none; }
   .device__bar { display: none; }
@@ -677,9 +681,9 @@ dialog::backdrop { background: rgba(11, 42, 91, .55); backdrop-filter: blur(3px)
 .cs-body h3 { font-size: 1.1rem; margin: 2rem 0 .6rem; }
 .cs-lead { font-size: 1.25rem; line-height: 1.55 !important; color: var(--blue-900); }
 .cs-body .cs-fig, .cs-body .cs-gallery, .cs-body .cs-sprints { margin-block: 1.75rem; }
-.cs-stats { list-style: none; margin: 1.75rem 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.cs-stats { list-style: none; margin: 1.75rem 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .cs-stats li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; box-shadow: var(--shadow-sm); }
-.cs-stats strong { display: block; font: 400 1.9rem/1.1 var(--font-display); color: var(--blue-600); margin-bottom: .3rem; }
+.cs-stats strong { display: block; font: 400 1.9rem/1.1 var(--font-display); color: var(--blue-600); margin-bottom: .3rem; overflow-wrap: anywhere; }
 .cs-stats span { font-size: .88rem; color: var(--ink-soft); }
 .cs-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
 .cs-box { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; }
@@ -697,7 +701,7 @@ dialog::backdrop { background: rgba(11, 42, 91, .55); backdrop-filter: blur(3px)
 .cs-quote cite { display: block; margin-top: .5rem; font-size: .88rem; font-style: normal; color: var(--ink-soft); }
 .cs-close { background: var(--blue-50); }
 @media (max-width: 767px) {
-  .cs-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .cs-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .cs-label { position: static; }
   .cs-section--tabbed .cs-body { padding-top: 0; }
   .cs-stats, .cs-two, .cs-gallery { grid-template-columns: 1fr; }
@@ -1306,3 +1310,16 @@ a.friends__name:hover { color: var(--orange-600); text-decoration-thickness: 3px
 .feature-article__more:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 /* Without a section above it: room for the Latest tab, and the next section supplies the space below */
 .feature-article--solo { padding: clamp(3rem, 6vw, 4rem) 0 0; }
+
+/* Hold space for areas that scripts fill in, so the page does not jump while loading */
+#idea-hero-svg { min-height: 410px; }
+#process-hero-svg { min-height: min(498px, calc(64.3vw + 129px)); }
+@media (max-width: 731px) { #idea-hero-svg { min-height: 484px; } }
+#article-filters:empty { min-height: 96px; }
+#articles:empty { min-height: 100vh; }
+@media (max-width: 1023px) { #article-filters:empty { min-height: 148px; } }
+@media (max-width: 599px) { #article-filters:empty { min-height: 356px; } }
+.related { border-top: 1px solid var(--line); }
+/* Very narrow phones (320px) */
+@media (max-width: 900px) { .split, .contact { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 374px) { .nav__secondary { gap: .65rem; } .nav__secondary a { font-size: .76rem; } }

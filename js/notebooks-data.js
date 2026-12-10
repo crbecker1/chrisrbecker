@@ -731,7 +731,7 @@
           title: 'Information design',
           caption: 'Charts that tell a story.',
           images: [
-            pic('design', '01-Design-Minard-Napoleon-Map.png', 'Flow map of Napoleon\'s march on Russia with a shrinking band', 'Minard, the march on Russia')
+            pic('design', '01-Design-Minard-Napoleon-Map.webp', 'Flow map of Napoleon\'s march on Russia with a shrinking band', 'Minard, the march on Russia')
           ]
         },
         {
@@ -931,7 +931,7 @@
             pic('space', '11-Space-Lunar-Lander.jpg', 'A white lunar module with a US flag and four legs', 'A lunar lander'),
             pic('space', '12-Space-Robby-The-Robot.jpg', 'Robby the Robot with a glass dome head', 'Robby the Robot'),
             pic('space', '13-Space-Space-Station-Painting.jpg', 'A painted space station with towers and glowing lights', 'A space station, painted'),
-            pic('space', '14-Space-Flying-Saucer.png', 'A flying saucer above a hillside with hikers below', 'A flying saucer over a hillside'),
+            pic('space', '14-Space-Flying-Saucer.webp', 'A flying saucer above a hillside with hikers below', 'A flying saucer over a hillside'),
             pic('space', '15-Space-Pixel-Star-Wars.jpg', 'Star Wars characters drawn as pixel art', 'Star Wars, in pixels')
           ]
         },
@@ -1002,7 +1002,7 @@
             pic('space', '40-Space-Light-Trails.jpg', 'White light trails sweeping through a dark field', 'Light trails, from LIFE'),
             pic('space', '41-Space-Orbit-Diagrams.jpg', 'Gold line diagrams of orbits and figure eights on black', 'Diagrams of orbits'),
             pic('space', '42-Space-Celestial-Sphere.jpg', 'A sketch of the celestial sphere with the ecliptic', 'The celestial sphere'),
-            pic('space', '43-Space-Curved-Surfaces.png', 'A line drawing of curved surfaces and spheres', 'Curved surfaces, drawn in lines'),
+            pic('space', '43-Space-Curved-Surfaces.webp', 'A line drawing of curved surfaces and spheres', 'Curved surfaces, drawn in lines'),
             pic('space', '44-Space-Huygens-Fresnel-Refraction.svg', 'Diagram of a wave refracting through a surface', 'Refraction, the Huygens-Fresnel principle')
           ]
         },
@@ -1161,7 +1161,7 @@
           images: [
             pic('writing', '36-Writing-Woody-Allen-Failing.jpg', 'Chalkboard quote: If you\'re not failing every now and again, it\'s a sign you\'re not doing anything very innovative', 'Woody Allen, on failing', 'contain'),
             pic('writing', '37-Writing-Stop-Waiting.png', 'Poster: Stop waiting for things to happen, go out and make them happen', 'Make things happen', 'contain'),
-            pic('writing', '38-Writing-Ray-Bradbury-Impossible.png', 'Ray Bradbury quote: We are an impossibility in an impossible universe', 'Ray Bradbury', 'contain'),
+            pic('writing', '38-Writing-Ray-Bradbury-Impossible.webp', 'Ray Bradbury quote: We are an impossibility in an impossible universe', 'Ray Bradbury', 'contain'),
             pic('writing', '39-Writing-Warhol-Anonymous.jpg', 'Poster: In the future everyone will be anonymous for 15 minutes', 'In the future, everyone will be anonymous for 15 minutes', 'contain'),
             pic('writing', '40-Writing-Love-Sex-Music.jpg', 'A hand-lettered sign: I don\'t believe in science, only love, sex, and music', 'Only love, sex, and music', 'contain')
           ]
@@ -1252,7 +1252,7 @@
           images: [
             pic('ux-ui', '04-UX-UI-Good-Infodesign-Venn.png', 'Venn diagram of what makes good information design', 'What makes good information design', 'contain'),
             pic('ux-ui', '05-UX-UI-Critical-Design-Thinking.jpg', 'Venn diagram of critical thinking and design thinking', 'Critical thinking and design thinking', 'contain'),
-            pic('ux-ui', '06-UX-UI-Fundamentals-Of-Experience-Design.png', 'Infographic on the fundamentals of experience design', 'Fundamentals of experience design', 'contain')
+            pic('ux-ui', '06-UX-UI-Fundamentals-Of-Experience-Design.webp', 'Infographic on the fundamentals of experience design', 'Fundamentals of experience design', 'contain')
           ]
         },
         {
@@ -1378,7 +1378,7 @@
           caption: 'More sites and screens.',
           images: [
             pic('ux-ui', '59-UX-UI-Christian-Woo-Site.jpg', 'A web page of a craftsman at a bench', 'A craftsmanship site', 'contain'),
-            pic('ux-ui', '60-UX-UI-Steven-Holl-Site.png', 'A website for an architecture studio over a mountain valley', 'Steven Holl Architects', 'contain'),
+            pic('ux-ui', '60-UX-UI-Steven-Holl-Site.webp', 'A website for an architecture studio over a mountain valley', 'Steven Holl Architects', 'contain'),
             pic('ux-ui', '61-UX-UI-News-Site.jpg', 'A dark news website with sports photos', 'A news site', 'contain'),
             pic('ux-ui', '62-UX-UI-Imac-Site.jpg', 'A coral and white website on an iMac', 'A site on an iMac', 'contain'),
             pic('ux-ui', '63-UX-UI-Bonobos-Checkout.png', 'The Bonobos checkout page', 'Bonobos checkout', 'contain'),
@@ -1569,7 +1569,7 @@
             pic('weirdstuff', '50-Weird-Elvis-Shotgun.jpg', 'Elvis holding a shotgun among a crowd', 'Elvis', ''),
             pic('weirdstuff', '51-Weird-Neon-1980.jpg', 'A 1980s illustration of a man holding a ball', '1980', 'contain'),
             pic('weirdstuff', '52-Weird-Awesome-Party.jpg', 'Text over a photo: I bet this party was awesome', 'I bet this party was awesome', 'contain'),
-            pic('weirdstuff', '53-Weird-Lazer-Pony.png', 'A woman between two white horses with neon lines', 'Lazer pony', '')
+            pic('weirdstuff', '53-Weird-Lazer-Pony.webp', 'A woman between two white horses with neon lines', 'Lazer pony', '')
           ]
         },
         {
@@ -1659,7 +1659,7 @@
           images: [
             pic('weirdstuff', '99-Weird-Facebook-Sistine.png', 'A Facebook page over The Creation of Adam', 'Facebook, Sistine edition', 'contain'),
             pic('weirdstuff', '100-Weird-Chair-Balance.jpg', 'A woman balancing on a chair on a chair', 'Balance', ''),
-            pic('weirdstuff', '101-Weird-Floating-Car.png', 'An amphibious car floating on a lake', 'A floating car', ''),
+            pic('weirdstuff', '101-Weird-Floating-Car.webp', 'An amphibious car floating on a lake', 'A floating car', ''),
             pic('weirdstuff', '102-Weird-John-Sink.jpg', 'A mint sink with letters spelling John', 'A very specific sink', ''),
             pic('weirdstuff', '103-Weird-Face-Lines.jpg', 'Two portraits with their features overpainted', 'Faces, overpainted', ''),
             pic('weirdstuff', '104-Weird-Waiters.jpg', 'Illustrated grid of waiters and diners', 'Waiters', ''),

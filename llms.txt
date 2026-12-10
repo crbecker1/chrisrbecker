@@ -37,7 +37,7 @@ This is the personal site of Chris R. Becker. Pages are static HTML with semanti
 - [OSU Robotics Icon System](https://www.chrisrbecker.com/project-osu-robotics.html): Project highlight: an icon system of badges for OSU Robotics, from concept to a shirt.\
 - [CRB|40: Shaping My Own Surfboard](https://www.chrisrbecker.com/project-surf-board.html): Personal project: for my 40th birthday I shaped my own surfboard with FoamEZ and used my graphic design background to customize it.
 - [Facilitating Fun: UXPA 2023 Poster](https://www.chrisrbecker.com/project-uxpa-poster.html): Project highlight: Facilitating Fun, a poster accepted to the UXPA 2023 International Conference in Austin on how UX helps teams collaborate and have more fun.
-- [AI Folksonomy Workshop: WIAD 2026](https://www.chrisrbecker.com/project-waid-folksonomy.html): Project highlight: a short lecture on folksonomy and a group workshop with 55+ designers at World IA Day 2026, creating folksonomic icons together.
+- [AI Folksonomy Workshop: WIAD 2026](https://www.chrisrbecker.com/project-wiad-folksonomy.html): Project highlight: a short lecture on folksonomy and a group workshop with 55+ designers at World IA Day 2026, creating folksonomic icons together.
 
 ## Other
 

@@ -104,7 +104,7 @@ window.ARTICLES = [
   },
   {
     title: 'AI + the age of choice',
-    url: 'https://medium.com/user-experience-design-1/failing-fast-with-ai-e30887321ef5?sk=51218d9f9bb883206527bdccacd7e3cc',
+    url: 'https://uxdesign.cc/ai-the-age-of-choice-5b799eacadde',
     date: '2025-08-17',
     tags: ['AI', 'Design/Code','UX'],
     excerpt: 'How AI should be used for less noise and more quality.',

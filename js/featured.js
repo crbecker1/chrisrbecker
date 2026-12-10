@@ -162,7 +162,7 @@
     "kind": "project"
   },
   {
-    "href": "project-waid-folksonomy.html",
+    "href": "project-wiad-folksonomy.html",
     "img": "images/projects/WAID-Taxonomy-workshop/web/WAID-23.jpg",
     "title": "AI Folksonomy Workshop: WIAD 2026",
     "sub": "A 50-minute lecture and workshop with 55+ designers",

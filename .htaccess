@@ -1,0 +1,16 @@
+# Custom "page not found" page
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Renamed page
+  RewriteRule ^project-waid-folksonomy\.html$ https://www.chrisrbecker.com/project-wiad-folksonomy.html [R=301,L]
+
+  # One address for the site: https + www (certificate checks under /.well-known are left alone)
+  RewriteCond %{HTTP_HOST} ^(www\.)?chrisrbecker\.com$ [NC]
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^www\. [NC]
+  RewriteRule ^(.*)$ https://www.chrisrbecker.com/$1 [R=301,L]
+</IfModule>
