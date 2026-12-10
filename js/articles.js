@@ -1,12 +1,14 @@
 /* ==========================================================================
    Articles shown on writing.html
    - Add one object per article; order doesn't matter (sorted by date).
-   - The newest article in the current filter gets the large featured card.
+   - The newest article in the current filter gets a large card labelled Latest.
+   - large is optional: true shows the article as a large card, mixed in among
+     the small cards. Give it an image and a featured label.
    - tags: any of UX, Product, Education, AI, DesignThinking, User Research,
      Design/Code, Design Systems, Interaction Design.
      The first tag sets the icon on the small card.
    - excerpt is the article's subtitle, shown on every card.
-   - image is optional (used only on the featured card).
+   - image is optional (used only on large cards).
    - featured is optional: true (label "Featured") or a short label string adds
      a blood-orange strip with that caption to the top of the small card.
    - topRated is optional: true adds a light-blue "Top rated" strip in the same
@@ -31,6 +33,8 @@ window.ARTICLES = [
     image: 'https://cdn-images-1.medium.com/max/1200/57c076bfa3105c41a754a345d5d0917a86486478a825815c67a32a73cb106311'
   },
   {
+    featured: 'Must read',
+    large: true,
     title: 'Users don’t see your design system',
     url: 'https://medium.com/user-experience-design-1/users-dont-see-your-design-system-d6abd51c18fc?sk=f10c877ab93bb1bb7329bad9063a7575',
     date: '2026-09-01',
@@ -56,6 +60,7 @@ window.ARTICLES = [
   },
   {
     featured: 'Must read',
+    large: true,
     title: 'We become what we behold',
     url: 'https://medium.com/user-experience-design-1/we-become-what-we-behold-b552cad26702?sk=bd30fbf2080d02165664bac20c66887c',
     date: '2026-04-16',
@@ -81,6 +86,7 @@ window.ARTICLES = [
   },
   {
     featured: 'Must read',
+    large: true,
     title: 'Let designers think',
     url: 'https://uxdesign.cc/let-designers-think-82721f458b73',
     date: '2025-11-11',

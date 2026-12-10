@@ -471,6 +471,7 @@ dialog::backdrop { background: rgba(11, 42, 91, .55); backdrop-filter: blur(3px)
 .tone-orange { background: var(--orange-100); color: var(--orange-600); }
 
 .article--featured { grid-column: span 2; grid-row: span 3; } /* 3 rows */
+@media (min-width: 1024px) { .article--right { grid-column: 3 / span 2; } }
 .article--featured .article__link { display: flex; flex-direction: column; height: auto; flex: 1; }
 /* Image takes whatever height the text leaves, so the card fits its 4 grid rows */
 .article__img { width: 100%; flex: 1 1 0; min-height: 0; object-fit: cover; background: var(--blue-50); }
@@ -1288,3 +1289,20 @@ a.friends__name:hover { color: var(--orange-600); text-decoration-thickness: 3px
 /* Modern defaults ---------------------------------------------------------- */
 @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
 @media (forced-colors: active) { :focus-visible { outline-color: Highlight; } .btn { border: 2px solid ButtonText; } }
+
+/* Home page: featured article bar between Services and Featured work */
+.feature-article { padding-bottom: clamp(1.5rem, calc(8vw - 2rem), 4.5rem); }
+.feature-article__bar { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; padding: clamp(1.5rem, 4vw, 2.5rem); background: var(--blue-900); color: #fff; border-radius: var(--radius); }
+.feature-article__bar > div { flex: 1 1 22rem; }
+.feature-article__label { margin: 0 0 .5rem; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--logo-blue); }
+.feature-article h2 { margin: 0 0 .5rem; color: #fff; font-size: clamp(1.4rem, 2.6vw, 2rem); }
+.feature-article__sub { margin: 0; color: rgba(255, 255, 255, .85); }
+.feature-article__btn { background: #fff; color: var(--blue-900); }
+.feature-article__btn:hover { background: var(--blue-100); color: var(--blue-900); transform: translateY(-2px); }
+.feature-article__btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.feature-article__more { display: inline-block; margin-top: .75rem; color: #fff; font-weight: 600; font-size: .95rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.feature-article__more:hover { color: #fff; text-decoration-thickness: 3px; }
+.feature-article__btn:hover .btn__arrow { transform: translate(2px, -2px); }
+.feature-article__more:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+/* Without a section above it: room for the Latest tab, and the next section supplies the space below */
+.feature-article--solo { padding: clamp(3rem, 6vw, 4rem) 0 0; }

@@ -72,7 +72,9 @@
   }
 
   /* ---------- Cards ---------- */
-  function featuredCard(a) {
+  const flagText = (a) => (a.featured ? (a.featured === true ? 'Featured' : String(a.featured)) : (a.topRated ? 'Top rated' : ''));
+
+  function featuredCard(a, label) {
     const t = tagInfo(a.tags[0]);
     const link = el('a', { class: 'article__link', href: a.url, target: '_blank', rel: 'noopener', title: a.tags.join(' · ') },
       a.image ? el('img', { class: 'article__img', src: a.image, alt: '', loading: 'lazy' }) : '',
@@ -100,12 +102,12 @@
     const bar = el('a', { class: 'article__cta', href: a.url, target: '_blank', rel: 'noopener', 'aria-hidden': 'true', tabindex: '-1' },
       el('span', { class: 'article__cta-text' }, 'Read on Medium'), icon('i-external'));
     return el('li', { class: 'article article--featured article--flagged' },
-      el('span', { class: 'article__tab' }, 'Latest'), link, tags, bar);
+      el('span', { class: 'article__tab' }, label), link, tags, bar);
   }
 
   function smallCard(a) {
     const t = tagInfo(a.tags[0]);
-    const flag = a.featured ? (a.featured === true ? 'Featured' : String(a.featured)) : (a.topRated ? 'Top rated' : '');
+    const flag = flagText(a);
     return el('li', { class: 'article' + (flag ? ' article--flagged' : '') },
       flag ? el('span', { class: 'article__tab' + (!a.featured ? ' article__tab--top' : '') }, flag) : '',
       el('a', { class: 'article__link', href: a.url, target: '_blank', rel: 'noopener', title: a.tags.join(' · ') },
@@ -125,7 +127,18 @@
 
   function render() {
     const list = active === ALL ? articles : articles.filter((a) => a.tags.includes(active));
-    grid.replaceChildren(...list.map((a, i) => (i === 0 ? featuredCard(a) : smallCard(a))));
+    // Mosaic: each large card (the newest, then any marked large) is followed by the six small
+    // cards that sit beside it, and the large cards alternate between the left and right side
+    const [latest, ...others] = list;
+    const large = latest ? [featuredCard(latest, 'Latest'),
+      ...others.filter((a) => a.large).map((a) => featuredCard(a, flagText(a) || 'Featured'))] : [];
+    const small = others.filter((a) => !a.large).map(smallCard);
+    const cards = large.flatMap((card, i) => {
+      const beside = small.splice(0, 6);
+      if (i % 2 && beside.length === 6) card.classList.add('article--right');
+      return [card, ...beside];
+    });
+    grid.replaceChildren(...cards, ...small);
     const noun = list.length === 1 ? 'article' : 'articles';
     status.textContent = active === ALL
       ? `Showing all ${list.length} ${noun}`
